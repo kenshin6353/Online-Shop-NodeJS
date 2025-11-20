@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Shop - Online Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <h1>⚡ TECH STORE</h1>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <button id="cart-btn" class="cart-btn">
+          🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome to Tech Store</h2>
+      <p>Premium tech products at unbeatable prices 🔥</p>
+    </section>
+
+    <section class="products">
+      <h3>Our Products</h3>
+      <div id="products-grid" class="products-grid">
+        <!-- Products will be loaded here -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Shopping Cart</h2>
+      <div id="cart-items"></div>
+      <div class="cart-total">
+        <strong>Total: $<span id="cart-total">0</span></strong>
+      </div>
+      <button id="checkout-btn" class="btn btn-primary">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-checkout">&times;</span>
+      <h2>Checkout</h2>
+      <form id="checkout-form">
+        <div class="form-group">
+          <label>Name:</label>
+          <input type="text" name="customerName" required>
+        </div>
+        <div class="form-group">
+          <label>Email:</label>
+          <input type="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label>Address:</label>
+          <textarea name="address" required></textarea>
+        </div>
+        <div class="cart-total">
+          <strong>Total: $<span id="checkout-total">0</span></strong>
+        </div>
+        <button type="submit" class="btn btn-success">Place Order</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
